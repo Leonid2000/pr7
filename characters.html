@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STAR WARS - Персонажи</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container header-grid">
+            <a href="index.html" class="logo">Star Wars</a>
+            <nav>
+                <a href="index.html">Главная</a>
+                <a href="films.html">Фильмы</a>
+                <a href="characters.html" class="active">Персонажи</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2 class="section-title">Легендарные персонажи</h2>
+        <div class="card-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px;">
+            
+            <div class="item-card">
+                <div class="card-img-wrapper" style="height: 250px; overflow: hidden;">
+                    <img src="img/ch1.webp" alt="Дарт Вейдер" style="width: 100%; height: 100%; object-fit: cover; display: block;" onerror="this.src='https://picsum.photos/id/1062/400/300.jpg'">
+                </div>
+                <div class="card-content">
+                    <h3>Дарт Вейдер</h3>
+                    <div class="card-meta">Темная сторона • Ситх</div>
+                    <p style="color: var(--text-gray);">Главное орудие террора Галактической Империи, некогда бывший величайшим джедаем.</p>
+                </div>
+            </div>
+
+            <div class="item-card">
+                <div class="card-img-wrapper" style="height: 250px; overflow: hidden;">
+                    <img src="img/ch2.jpg" alt="Люк Скайуокер" style="width: 100%; height: 100%; object-fit: cover; display: block;" onerror="this.src='https://picsum.photos/id/1069/400/300.jpg'">
+                </div>
+                <div class="card-content">
+                    <h3>Люк Скайуокер</h3>
+                    <div class="card-meta">Светлая сторона • Джедай</div>
+                    <p style="color: var(--text-gray);">Сын Энакина, восстановивший баланс Силы и возродивший новый Орден Джедаев.</p>
+                </div>
+            </div>
+
+            <div class="item-card">
+                <div class="card-img-wrapper" style="height: 250px; overflow: hidden;">
+                    <img src="img/ch3.jpg" alt="Оби-Ван Кеноби" style="width: 100%; height: 100%; object-fit: cover; display: block;" onerror="this.src='https://picsum.photos/id/1080/400/300.jpg'">
+                </div>
+                <div class="card-content">
+                    <h3>Оби-Ван Кеноби</h3>
+                    <div class="card-meta">Светлая сторона • Магистр</div>
+                    <p style="color: var(--text-gray);">Мудрый наставник Энакина и Люка Скайуокеров, прошедший сквозь пламя Войн Клонов.</p>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="container footer-grid">
+            <p>© 2026 Галактическая Империя. Учебный макет ПР7.</p>
+            <p>Разработчик: Студент</p>
+        </div>
+    </footer>
+
+</body>
+</html>

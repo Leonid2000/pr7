@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STAR WARS - Главная</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container header-grid">
+            <a href="index.html" class="logo">Star Wars</a>
+            <nav>
+                <a href="index.html" class="active">Главная</a>
+                <a href="films.html">Фильмы</a>
+                <a href="characters.html">Персонажи</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero-banner">
+            <h1>Давным-давно в далекой-далекой галактике...</h1>
+            <p>Добро пожаловать на энциклопедический портал, посвященный величайшей космической саге Джорджа Лукаса.</p>
+        </section>
+
+        <section id="history">
+            <h2 class="section-title">Раздел I: История Саги</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <h3>О вселенной</h3>
+                    <p style="margin-bottom: 15px;"><strong>«Звёздные войны»</strong> — всемирно известная медиафраншиза в жанре космической оперы, созданная американским режиссёром и продюсером <strong>Джорджем Лукасом</strong> в 1970-х годах.</p>
+                    <p>Сага оказала колоссальное влияние на поп-культуру, объединив миллионы фанатов по всему миру. Сюжет описывает противостояние светлой (Джедаи) и темной (Ситхи) сторон Силы.</p>
+                </div>
+                <div class="about-img">
+                    <img src="img/history.jpg" alt="История Звездных войн" onerror="this.src='https://picsum.photos/id/116/600/400.jpg'">
+                </div>
+            </div>
+        </section>
+
+        <section id="explore">
+            <h2 class="section-title">Раздел II: Исследуй Галактику</h2>
+            <div class="card-grid">
+                <div class="item-card">
+                    <div class="card-img-wrapper">
+                        <img src="img/explore1.jpg" alt="Кинематограф" onerror="this.src='https://picsum.photos/id/367/400/350.jpg'">
+                    </div>
+                    <div class="card-content">
+                        <h3>Кинематограф</h3>
+                        <p style="color: var(--text-gray); flex-grow: 1;">Полный список эпизодов оригинальной трилогии, приквелов и сиквелов саги.</p>
+                        <a href="films.html" style="color: var(--gold); text-decoration: none; font-weight: bold; margin-top: 15px;">Смотреть фильмы →</a>
+                    </div>
+                </div>
+                <div class="item-card">
+                    <div class="card-img-wrapper">
+                        <img src="img/explore2.jpg" alt="Персонажи" onerror="this.src='https://picsum.photos/id/446/400/350.jpg'">
+                    </div>
+                    <div class="card-content">
+                        <h3>Герои и Злодеи</h3>
+                        <p style="color: var(--text-gray); flex-grow: 1;">Узнайте больше о великих рыцарях-джедаях, владыках ситхов и штурмовиках.</p>
+                        <a href="characters.html" style="color: var(--gold); text-decoration: none; font-weight: bold; margin-top: 15px;">К персонажам →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="facts">
+            <h2 class="section-title">Раздел III: Интересные факты</h2>
+            <div class="facts-list">
+                <div class="fact-item">
+                    <strong>Язык Джав:</strong> Звуки, издаваемые маленькими существами Джавами, на самом деле являются ускоренной записью зулусского языка.
+                </div>
+                <div class="fact-item">
+                    <strong>Культовая фраза:</strong> Знаменитая реплика «У меня плохое предчувствие насчет этого» произносится во всех фильмах франшизы.
+                </div>
+                <div class="fact-item">
+                    <strong>Дыхание Дарта Вейдера:</strong> Фирменный звук дыхания Вейдера был записан с помощью обычного аквалангического регулятора.
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-grid">
+            <p>© 2026 Галактическая Империя. Учебный макет ПР7.</p>
+            <p>Разработчик: Студент</p>
+        </div>
+    </footer>
+
+</body>
+</html>
